@@ -1,4 +1,5 @@
-## Hi there 👋
+hi i'm helen! a 2nd-year @ yale university studying
+computing & the arts :) 
 
 <!--
 **helenhuangg/helenhuangg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
