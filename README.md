@@ -1,7 +1,7 @@
 hi i'm helen! a 2nd-year @ yale university studying
 computing & the arts :) 
 
-view [portfolio](https://helens.design).
+view [portfolio](https://helens.design)!!
 
 <!--
 **helenhuangg/helenhuangg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
